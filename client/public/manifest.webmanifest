@@ -1,0 +1,10 @@
+{
+  "name": "IronCore GymOS",
+  "short_name": "GymOS",
+  "description": "Sistema Profesional Multi-Gimnasio White-Label: Socios, Control de Acceso QR, POS, Caja, Rutinas y Licencias.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#a3e635",
+  "icons": []
+}
